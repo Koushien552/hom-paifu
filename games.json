@@ -4785,6 +4785,214 @@
      "score": 13000
     }
    ]
+  },
+  {
+   "uuid": "261122-0f6c7e40-8e72-49f8-a550-b6238270549c",
+   "file": "raw/261122-0f6c7e40-8e72-49f8-a550-b6238270549c.bin",
+   "json": "json/261122-0f6c7e40-8e72-49f8-a550-b6238270549c.json",
+   "start_time": 1795348859,
+   "end_time": 1795354111,
+   "rounds": 19,
+   "accounts": [
+    {
+     "seat": 2,
+     "nickname": "はるはる0321",
+     "account_id": 108756794
+    },
+    {
+     "seat": 1,
+     "nickname": "セシリア@25",
+     "account_id": 104424966
+    },
+    {
+     "seat": 3,
+     "nickname": "@あかねん。",
+     "account_id": 104417022
+    },
+    {
+     "seat": 0,
+     "nickname": "くれそー",
+     "account_id": 103839641
+    }
+   ],
+   "result": [
+    {
+     "seat": 0,
+     "total_point": 60600,
+     "score": 40600
+    },
+    {
+     "seat": 3,
+     "total_point": 12100,
+     "score": 32100
+    },
+    {
+     "seat": 1,
+     "total_point": -10700,
+     "score": 29300
+    },
+    {
+     "seat": 2,
+     "total_point": -62000,
+     "score": -2000
+    }
+   ]
+  },
+  {
+   "uuid": "261122-6686b8ca-a9a1-45f6-b58b-84a153c23145",
+   "file": "raw/261122-6686b8ca-a9a1-45f6-b58b-84a153c23145.bin",
+   "json": "json/261122-6686b8ca-a9a1-45f6-b58b-84a153c23145.json",
+   "start_time": 1795348904,
+   "end_time": 1795351072,
+   "rounds": 12,
+   "accounts": [
+    {
+     "seat": 1,
+     "nickname": "こぱちそ",
+     "account_id": 101968776
+    },
+    {
+     "seat": 2,
+     "nickname": "秋ノ空蝉",
+     "account_id": 107766847
+    },
+    {
+     "seat": 3,
+     "nickname": "nemuneko309",
+     "account_id": 104414975
+    },
+    {
+     "seat": 0,
+     "nickname": "Mr四着回避",
+     "account_id": 107188533
+    }
+   ],
+   "result": [
+    {
+     "seat": 0,
+     "total_point": 51700,
+     "score": 31700
+    },
+    {
+     "seat": 1,
+     "total_point": 10900,
+     "score": 30900
+    },
+    {
+     "seat": 3,
+     "total_point": -11400,
+     "score": 28600
+    },
+    {
+     "seat": 2,
+     "total_point": -51200,
+     "score": 8800
+    }
+   ]
+  },
+  {
+   "uuid": "261122-f362729e-0ac1-4d90-86a7-47940c3728a4",
+   "file": "raw/261122-f362729e-0ac1-4d90-86a7-47940c3728a4.bin",
+   "json": "json/261122-f362729e-0ac1-4d90-86a7-47940c3728a4.json",
+   "start_time": 1795352748,
+   "end_time": 1795355280,
+   "rounds": 13,
+   "accounts": [
+    {
+     "seat": 0,
+     "nickname": "Mr四着回避",
+     "account_id": 107188533
+    },
+    {
+     "seat": 2,
+     "nickname": "秋ノ空蝉",
+     "account_id": 107766847
+    },
+    {
+     "seat": 3,
+     "nickname": "形式テンパイ",
+     "account_id": 104676578
+    },
+    {
+     "seat": 1,
+     "nickname": "ただのはやし",
+     "account_id": 103945598
+    }
+   ],
+   "result": [
+    {
+     "seat": 2,
+     "total_point": 71100,
+     "score": 51100
+    },
+    {
+     "seat": 1,
+     "total_point": 18800,
+     "score": 38800
+    },
+    {
+     "seat": 0,
+     "total_point": -21600,
+     "score": 18400
+    },
+    {
+     "seat": 3,
+     "total_point": -68300,
+     "score": -8300
+    }
+   ]
+  },
+  {
+   "uuid": "261122-28965938-77be-485b-92dc-29bfcea6d057",
+   "file": "raw/261122-28965938-77be-485b-92dc-29bfcea6d057.bin",
+   "json": "json/261122-28965938-77be-485b-92dc-29bfcea6d057.json",
+   "start_time": 1795355171,
+   "end_time": 1795357874,
+   "rounds": 11,
+   "accounts": [
+    {
+     "seat": 2,
+     "nickname": "とらとらっぴー",
+     "account_id": 72389926
+    },
+    {
+     "seat": 3,
+     "nickname": "爆炎の炎",
+     "account_id": 105601167
+    },
+    {
+     "seat": 0,
+     "nickname": "39人ニキ",
+     "account_id": 106827767
+    },
+    {
+     "seat": 1,
+     "nickname": "ゴマ油。",
+     "account_id": 106755000
+    }
+   ],
+   "result": [
+    {
+     "seat": 0,
+     "total_point": 58200,
+     "score": 38200
+    },
+    {
+     "seat": 3,
+     "total_point": 9900,
+     "score": 29900
+    },
+    {
+     "seat": 2,
+     "total_point": -13100,
+     "score": 26900
+    },
+    {
+     "seat": 1,
+     "total_point": -55000,
+     "score": 5000
+    }
+   ]
   }
  ]
 }
