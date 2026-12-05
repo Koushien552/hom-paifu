@@ -5201,6 +5201,110 @@
      "score": 4400
     }
    ]
+  },
+  {
+   "uuid": "261205-95f62511-014b-4924-89e4-51a85b0c9532",
+   "file": "raw/261205-95f62511-014b-4924-89e4-51a85b0c9532.bin",
+   "json": "json/261205-95f62511-014b-4924-89e4-51a85b0c9532.json",
+   "start_time": 1796472076,
+   "end_time": 1796474339,
+   "rounds": 12,
+   "accounts": [
+    {
+     "seat": 1,
+     "nickname": "Delth",
+     "account_id": 106120719
+    },
+    {
+     "seat": 3,
+     "nickname": "@あかねん。",
+     "account_id": 104417022
+    },
+    {
+     "seat": 0,
+     "nickname": "ピノット麻雀",
+     "account_id": 106707531
+    },
+    {
+     "seat": 2,
+     "nickname": "偏屈な向日葵",
+     "account_id": 103626543
+    }
+   ],
+   "result": [
+    {
+     "seat": 3,
+     "total_point": 58900,
+     "score": 38900
+    },
+    {
+     "seat": 2,
+     "total_point": 14800,
+     "score": 34800
+    },
+    {
+     "seat": 1,
+     "total_point": -10600,
+     "score": 29400
+    },
+    {
+     "seat": 0,
+     "total_point": -63100,
+     "score": -3100
+    }
+   ]
+  },
+  {
+   "uuid": "261205-aa845492-8714-4cef-94b8-2d3c3be55e74",
+   "file": "raw/261205-aa845492-8714-4cef-94b8-2d3c3be55e74.bin",
+   "json": "json/261205-aa845492-8714-4cef-94b8-2d3c3be55e74.json",
+   "start_time": 1796475617,
+   "end_time": 1796478318,
+   "rounds": 13,
+   "accounts": [
+    {
+     "seat": 3,
+     "nickname": "Delth",
+     "account_id": 106120719
+    },
+    {
+     "seat": 2,
+     "nickname": "裏目ノプロ",
+     "account_id": 107807167
+    },
+    {
+     "seat": 0,
+     "nickname": "偏屈な向日葵",
+     "account_id": 103626543
+    },
+    {
+     "seat": 1,
+     "nickname": "人亜目",
+     "account_id": 106055370
+    }
+   ],
+   "result": [
+    {
+     "seat": 3,
+     "total_point": 58900,
+     "score": 38900
+    },
+    {
+     "seat": 2,
+     "total_point": 10000,
+     "score": 30000
+    },
+    {
+     "seat": 1,
+     "total_point": -18200,
+     "score": 21800
+    },
+    {
+     "seat": 0,
+     "total_point": -50700,
+     "score": 9300
+    }
+   ]
   }
  ]
 }
