@@ -5305,6 +5305,110 @@
      "score": 9300
     }
    ]
+  },
+  {
+   "uuid": "261206-6568c703-6a22-482c-8bb8-98412b7310bf",
+   "file": "raw/261206-6568c703-6a22-482c-8bb8-98412b7310bf.bin",
+   "json": "json/261206-6568c703-6a22-482c-8bb8-98412b7310bf.json",
+   "start_time": 1796558495,
+   "end_time": 1796560769,
+   "rounds": 9,
+   "accounts": [
+    {
+     "seat": 2,
+     "nickname": "MT2132",
+     "account_id": 107389380
+    },
+    {
+     "seat": 1,
+     "nickname": "こぱちそ",
+     "account_id": 101968776
+    },
+    {
+     "seat": 3,
+     "nickname": "櫟木T",
+     "account_id": 108077870
+    },
+    {
+     "seat": 0,
+     "nickname": "Waaaataa",
+     "account_id": 108900002
+    }
+   ],
+   "result": [
+    {
+     "seat": 2,
+     "total_point": 57000,
+     "score": 37000
+    },
+    {
+     "seat": 0,
+     "total_point": 13200,
+     "score": 33200
+    },
+    {
+     "seat": 3,
+     "total_point": -16400,
+     "score": 23600
+    },
+    {
+     "seat": 1,
+     "total_point": -53800,
+     "score": 6200
+    }
+   ]
+  },
+  {
+   "uuid": "261206-c6f6e4d6-0aae-4901-b657-a8fa9a92dbcd",
+   "file": "raw/261206-c6f6e4d6-0aae-4901-b657-a8fa9a92dbcd.bin",
+   "json": "json/261206-c6f6e4d6-0aae-4901-b657-a8fa9a92dbcd.json",
+   "start_time": 1796562048,
+   "end_time": 1796566644,
+   "rounds": 15,
+   "accounts": [
+    {
+     "seat": 2,
+     "nickname": "かっくんtv3",
+     "account_id": 106207685
+    },
+    {
+     "seat": 0,
+     "nickname": "Waaaataa",
+     "account_id": 108900002
+    },
+    {
+     "seat": 1,
+     "nickname": "食用ピーナッツ",
+     "account_id": 101626084
+    },
+    {
+     "seat": 3,
+     "nickname": "MT2132",
+     "account_id": 107389380
+    }
+   ],
+   "result": [
+    {
+     "seat": 1,
+     "total_point": 59700,
+     "score": 39700
+    },
+    {
+     "seat": 3,
+     "total_point": 14500,
+     "score": 34500
+    },
+    {
+     "seat": 0,
+     "total_point": -15200,
+     "score": 24800
+    },
+    {
+     "seat": 2,
+     "total_point": -59000,
+     "score": 1000
+    }
+   ]
   }
  ]
 }
